@@ -3,13 +3,14 @@
  "series": "IEX options average daily volume by month, in contracts",
  "start": "2026-10",
  "values": [
-  119654
+  119654,
+  492641
  ],
  "mtd": {
-  "month": "2026-11",
-  "through": "2026-11-27",
-  "trading_days": 19,
-  "value": 487123
+  "month": "2026-12",
+  "through": "2026-12-01",
+  "trading_days": 1,
+  "value": 709836
  },
- "updated": "2026-11-28"
+ "updated": "2026-12-02"
 }
