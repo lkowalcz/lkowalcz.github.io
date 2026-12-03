@@ -8,9 +8,9 @@
  ],
  "mtd": {
   "month": "2026-12",
-  "through": "2026-12-01",
-  "trading_days": 1,
-  "value": 709836
+  "through": "2026-12-02",
+  "trading_days": 2,
+  "value": 719243
  },
- "updated": "2026-12-02"
+ "updated": "2026-12-03"
 }
