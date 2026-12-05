@@ -2,7 +2,7 @@
  "source": "https://www.cboe.com/us/equities/market_share/",
  "series": "IEX average daily traded dollar value by month, in USD",
  "start": "2016-09",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "values": [
   4554293234,
   4838163998,
@@ -130,8 +130,8 @@
  ],
  "mtd": {
   "month": "2026-12",
-  "through": "2026-12-03",
-  "trading_days": 3,
-  "value": 41545617546
+  "through": "2026-12-04",
+  "trading_days": 4,
+  "value": 41049423363
  }
 }
